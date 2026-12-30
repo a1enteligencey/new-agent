@@ -1,0 +1,6 @@
+[
+  {"capability":"code","source":"https://github.com/ahub5486-stack/screenshot-perfect","outcome":"copied unchanged","status":"done","next_action":null},
+  {"capability":"images","source":"CDN pointers of the source project","outcome":"re-uploaded to this project","status":"done","next_action":null},
+  {"capability":"database, records, auth, payments, email, schedules, webhooks","source":"none in the repository","outcome":"nothing to migrate","status":"done","next_action":null},
+  {"capability":"MyAgent backend links","source":"src/lib/myagent-config.ts","outcome":"preserved","status":"done","next_action":null}
+]
